@@ -1,4 +1,4 @@
-# 💸 Smart Expense Tracker
+# Smart Expense Tracker
 
 A full stack web application for managing employee work expenses. Employees can submit expenses for approval, and managers can review, approve, or reject them — all through a clean, responsive interface.
 
@@ -20,7 +20,7 @@ A full stack web application for managing employee work expenses. Employees can 
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### Backend
 | Technology | Purpose |
@@ -47,7 +47,7 @@ A full stack web application for managing employee work expenses. Employees can 
 
 ---
 
-## ✨ Features
+## Features
 
 ### Authentication
 - User registration (new users are registered as `EMPLOYEE`)
@@ -75,7 +75,7 @@ A full stack web application for managing employee work expenses. Employees can 
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 smart-expense-tracker/
@@ -136,7 +136,7 @@ smart-expense-tracker/
 
 ---
 
-## 🗄️ Database Schema
+## Database Schema
 
 ```sql
 -- Users (employees and managers)
@@ -169,7 +169,7 @@ CREATE TABLE expenses (
 
 ---
 
-## 🔌 REST API Endpoints
+## REST API Endpoints
 
 ### Auth
 | Method | Endpoint | Access | Description |
@@ -193,7 +193,7 @@ CREATE TABLE expenses (
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### Prerequisites
 - Java 21+
@@ -285,7 +285,7 @@ Once the seed data is loaded, you can log in with:
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 There are several features I would add given more time:
 
@@ -302,7 +302,7 @@ There are several features I would add given more time:
 
 ---
 
-## 📁 Running in Production
+## Running in Production
 
 For a production build of the frontend:
 
@@ -313,16 +313,3 @@ npm run build
 
 This outputs a `dist/` folder of static files that can be served from any web server (Nginx, Vercel, etc.) or embedded into the Spring Boot JAR.
 
----
-
-## 👤 Author
-
-**[Your Name]**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
